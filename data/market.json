@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:35+08:00",
+  "updated_at": "2026-12-02T21:35+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -104,7 +104,7 @@
       "pct": -0.6,
       "high": 22721.59,
       "low": 22466.87,
-      "observed": "2026/12/02 17:20:07",
+      "observed": "2026/12/02 18:31:07",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3623.31,
+      "price": 3658.96,
       "prev": 3606.41,
-      "chg": 16.9,
-      "pct": 0.47,
-      "high": 3628.52,
+      "chg": 52.55,
+      "pct": 1.46,
+      "high": 3659.39,
       "low": 3570.66,
-      "observed": "17:34:00",
+      "observed": "21:34:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 87.35,
+      "price": 87.24,
       "prev": 86.41,
-      "chg": 0.94,
-      "pct": 1.08,
-      "high": 87.96,
+      "chg": 0.83,
+      "pct": 0.96,
+      "high": 87.99,
       "low": 86.03,
-      "observed": "17:35:02",
+      "observed": "21:35:04",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 43.87,
+      "price": 44.42,
       "prev": 43.27,
-      "chg": 0.6,
-      "pct": 1.37,
-      "high": 44.06,
+      "chg": 1.15,
+      "pct": 2.66,
+      "high": 44.44,
       "low": 42.41,
-      "observed": "17:34:39",
+      "observed": "21:35:05",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-02T17:35+08:00",
+    "generated_at": "2026-12-02T21:35+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -523,7 +523,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 3
+      "news_verified_today": 4
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
