@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:57+08:00",
+  "updated_at": "2026-12-04T01:53+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -65,7 +65,7 @@
       "pct": -0.06,
       "high": 891.75,
       "low": 869.33,
-      "observed": "20261203153208",
+      "observed": "20261203153202",
       "source": "腾讯行情"
     },
     {
@@ -113,39 +113,39 @@
       "code": "usDJI",
       "name": "道琼斯",
       "url": "https://quote.eastmoney.com/gb/.DJI.html",
-      "price": 51257.32,
-      "prev": 50935.33,
-      "chg": 321.99,
-      "pct": 0.63,
-      "high": 51429.33,
-      "low": 50952.09,
-      "observed": "2026-12-02 16:30:11",
+      "price": 51096.5,
+      "prev": 51257.32,
+      "chg": -160.82,
+      "pct": -0.31,
+      "high": 51140.59,
+      "low": 50736.04,
+      "observed": "2026-12-03 12:53:20",
       "source": "腾讯行情"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "url": "https://quote.eastmoney.com/gb/.IXIC.html",
-      "price": 24689.01,
-      "prev": 24800.05,
-      "chg": -111.04,
-      "pct": -0.45,
-      "high": 24782.67,
-      "low": 24551.68,
-      "observed": "2026-12-02 17:15:59",
+      "price": 24841.48,
+      "prev": 24689.01,
+      "chg": 152.47,
+      "pct": 0.62,
+      "high": 24865.43,
+      "low": 24506.61,
+      "observed": "2026-12-03 12:53:20",
       "source": "腾讯行情"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "url": "https://quote.eastmoney.com/gb/.INX.html",
-      "price": 7401.26,
-      "prev": 7404.2,
-      "chg": -2.94,
-      "pct": -0.04,
-      "high": 7427.36,
-      "low": 7381.75,
-      "observed": "2026-12-02 16:29:45",
+      "price": 7414.61,
+      "prev": 7401.26,
+      "chg": 13.35,
+      "pct": 0.18,
+      "high": 7421.78,
+      "low": 7345.47,
+      "observed": "2026-12-03 12:53:20",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3756.42,
+      "price": 3745.71,
       "prev": 3660.58,
-      "chg": 95.84,
-      "pct": 2.62,
+      "chg": 85.13,
+      "pct": 2.33,
       "high": 3777.94,
       "low": 3637.66,
-      "observed": "21:57:00",
+      "observed": "01:52:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 85.13,
+      "price": 85.11,
       "prev": 86.99,
-      "chg": -1.86,
-      "pct": -2.14,
+      "chg": -1.88,
+      "pct": -2.16,
       "high": 87.54,
-      "low": 84.67,
-      "observed": "21:57:06",
+      "low": 84.54,
+      "observed": "01:53:05",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 46.18,
+      "price": 46.62,
       "prev": 44.73,
-      "chg": 1.45,
-      "pct": 3.26,
-      "high": 46.81,
+      "chg": 1.89,
+      "pct": 4.24,
+      "high": 47.01,
       "low": 44.32,
-      "observed": "21:57:08",
+      "observed": "01:53:03",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-03T21:57+08:00",
+    "generated_at": "2026-12-04T01:53+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -215,7 +215,7 @@
     },
     "session": {
       "is_trading_day": true,
-      "next_session": "2026-12-04",
+      "next_session": "2026-12-07",
       "quote_date": "2026-12-03",
       "calendar_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
       "calendar_year": 2026
@@ -448,17 +448,7 @@
         "priority": "downside"
       }
     ],
-    "events": [
-      {
-        "title": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上...",
-        "source": "中国人民银行",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026120308474624672/index.html",
-        "channel": "货币与信用",
-        "pathway": "融资成本 / 信用供给 → 企业现金流与折现率",
-        "check": "核对额度、适用对象、期限和银行实际执行；支持力度未量化前不判定板块必然上涨。",
-        "evidence": "标题触发的研究假设，尚未完成全文核验"
-      }
-    ],
+    "events": [],
     "model_catalog": [
       {
         "name": "DCF与资本成本",
@@ -533,7 +523,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 7
+      "news_verified_today": 0
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
