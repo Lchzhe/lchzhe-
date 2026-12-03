@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:53+08:00",
+  "updated_at": "2026-12-04T03:29+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -65,7 +65,7 @@
       "pct": -0.06,
       "high": 891.75,
       "low": 869.33,
-      "observed": "20261203153202",
+      "observed": "20261203153208",
       "source": "腾讯行情"
     },
     {
@@ -113,39 +113,39 @@
       "code": "usDJI",
       "name": "道琼斯",
       "url": "https://quote.eastmoney.com/gb/.DJI.html",
-      "price": 51096.5,
+      "price": 51117.86,
       "prev": 51257.32,
-      "chg": -160.82,
-      "pct": -0.31,
-      "high": 51140.59,
+      "chg": -139.46,
+      "pct": -0.27,
+      "high": 51166.55,
       "low": 50736.04,
-      "observed": "2026-12-03 12:53:20",
+      "observed": "2026-12-03 14:30:00",
       "source": "腾讯行情"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "url": "https://quote.eastmoney.com/gb/.IXIC.html",
-      "price": 24841.48,
+      "price": 24700.49,
       "prev": 24689.01,
-      "chg": 152.47,
-      "pct": 0.62,
+      "chg": 11.48,
+      "pct": 0.05,
       "high": 24865.43,
       "low": 24506.61,
-      "observed": "2026-12-03 12:53:20",
+      "observed": "2026-12-03 14:30:00",
       "source": "腾讯行情"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "url": "https://quote.eastmoney.com/gb/.INX.html",
-      "price": 7414.61,
+      "price": 7391.81,
       "prev": 7401.26,
-      "chg": 13.35,
-      "pct": 0.18,
+      "chg": -9.45,
+      "pct": -0.13,
       "high": 7421.78,
       "low": 7345.47,
-      "observed": "2026-12-03 12:53:20",
+      "observed": "2026-12-03 14:30:00",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3745.71,
+      "price": 3755.57,
       "prev": 3660.58,
-      "chg": 85.13,
-      "pct": 2.33,
+      "chg": 94.99,
+      "pct": 2.59,
       "high": 3777.94,
       "low": 3637.66,
-      "observed": "01:52:00",
+      "observed": "03:29:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 85.11,
+      "price": 84.39,
       "prev": 86.99,
-      "chg": -1.88,
-      "pct": -2.16,
+      "chg": -2.6,
+      "pct": -2.99,
       "high": 87.54,
-      "low": 84.54,
-      "observed": "01:53:05",
+      "low": 84.14,
+      "observed": "03:30:01",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 46.62,
+      "price": 46.6,
       "prev": 44.73,
-      "chg": 1.89,
-      "pct": 4.24,
+      "chg": 1.87,
+      "pct": 4.19,
       "high": 47.01,
       "low": 44.32,
-      "observed": "01:53:03",
+      "observed": "03:30:01",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-04T01:53+08:00",
+    "generated_at": "2026-12-04T03:29+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -448,7 +448,17 @@
         "priority": "downside"
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "title": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+        "source": "巨潮资讯",
+        "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688172&orgId=9900053758&announcementId=1225707131&announcementTime=2026-12-04",
+        "channel": "公司与治理",
+        "pathway": "现金流、股本或治理变化 → 估值与风险溢价",
+        "check": "核对正式公告与财务影响；风险警示、诉讼和减持先列入风险清单。",
+        "evidence": "标题触发的研究假设，尚未完成全文核验"
+      }
+    ],
     "model_catalog": [
       {
         "name": "DCF与资本成本",
@@ -523,7 +533,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 0
+      "news_verified_today": 5
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
