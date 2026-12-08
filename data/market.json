@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:49+08:00",
+  "updated_at": "2026-12-09T06:41+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -65,7 +65,7 @@
       "pct": 3.75,
       "high": 831.98,
       "low": 795.17,
-      "observed": "20261208153331",
+      "observed": "20261208153310",
       "source": "腾讯行情"
     },
     {
@@ -113,39 +113,39 @@
       "code": "usDJI",
       "name": "道琼斯",
       "url": "https://quote.eastmoney.com/gb/.DJI.html",
-      "price": 50593.24,
+      "price": 50738.8,
       "prev": 50420.61,
-      "chg": 172.63,
-      "pct": 0.34,
-      "high": 50606.04,
-      "low": 50448.94,
-      "observed": "2026-12-08 09:51:21",
+      "chg": 318.19,
+      "pct": 0.63,
+      "high": 50771.34,
+      "low": 50262.12,
+      "observed": "2026-12-08 16:30:37",
       "source": "腾讯行情"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "url": "https://quote.eastmoney.com/gb/.IXIC.html",
-      "price": 24079.14,
+      "price": 24026.1,
       "prev": 23826.04,
-      "chg": 253.1,
-      "pct": 1.06,
+      "chg": 200.06,
+      "pct": 0.84,
       "high": 24086.85,
-      "low": 23861.96,
-      "observed": "2026-12-08 09:51:21",
+      "low": 23804.6,
+      "observed": "2026-12-08 17:15:59",
       "source": "腾讯行情"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "url": "https://quote.eastmoney.com/gb/.INX.html",
-      "price": 7267.03,
+      "price": 7257.08,
       "prev": 7222.54,
-      "chg": 44.49,
-      "pct": 0.62,
-      "high": 7269.49,
-      "low": 7232.18,
-      "observed": "2026-12-08 09:51:21",
+      "chg": 34.54,
+      "pct": 0.48,
+      "high": 7270.1,
+      "low": 7204.89,
+      "observed": "2026-12-08 16:27:48",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3776.7,
+      "price": 3758.66,
       "prev": 3780.9,
-      "chg": -4.2,
-      "pct": -0.11,
+      "chg": -22.24,
+      "pct": -0.59,
       "high": 3801.25,
-      "low": 3757.08,
-      "observed": "22:50:00",
+      "low": 3754.69,
+      "observed": "05:58:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 81.95,
+      "price": 82.31,
       "prev": 81.59,
-      "chg": 0.36,
-      "pct": 0.44,
+      "chg": 0.72,
+      "pct": 0.89,
       "high": 82.65,
       "low": 80.8,
-      "observed": "22:51:04",
+      "observed": "05:59:59",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 45.39,
+      "price": 45.2,
       "prev": 45.06,
-      "chg": 0.33,
-      "pct": 0.72,
+      "chg": 0.14,
+      "pct": 0.31,
       "high": 46.23,
       "low": 45.08,
-      "observed": "22:51:00",
+      "observed": "05:59:59",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-08T22:49+08:00",
+    "generated_at": "2026-12-09T06:41+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -215,7 +215,7 @@
     },
     "session": {
       "is_trading_day": true,
-      "next_session": "2026-12-09",
+      "next_session": "2026-12-10",
       "quote_date": "2026-12-08",
       "calendar_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
       "calendar_year": 2026
@@ -448,7 +448,17 @@
         "priority": "downside"
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "title": "吉林亚泰（集团）股份有限公司关于累计诉讼、仲裁的补充公告",
+        "source": "巨潮资讯",
+        "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600881&orgId=gssh0600881&announcementId=1225715372&announcementTime=2026-12-09",
+        "channel": "公司与治理",
+        "pathway": "现金流、股本或治理变化 → 估值与风险溢价",
+        "check": "核对正式公告与财务影响；风险警示、诉讼和减持先列入风险清单。",
+        "evidence": "标题触发的研究假设，尚未完成全文核验"
+      }
+    ],
     "model_catalog": [
       {
         "name": "DCF与资本成本",
@@ -523,7 +533,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 3
+      "news_verified_today": 5
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
