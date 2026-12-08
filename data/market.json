@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:31+08:00",
+  "updated_at": "2026-12-08T12:49+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -13,7 +13,7 @@
       "pct": 0.9,
       "high": 3632.99,
       "low": 3583.17,
-      "observed": "20261208113300",
+      "observed": "20261208120500",
       "source": "腾讯行情"
     },
     {
@@ -26,7 +26,7 @@
       "pct": 1.74,
       "high": 10783.41,
       "low": 10502.2,
-      "observed": "20261208113330",
+      "observed": "20261208120530",
       "source": "腾讯行情"
     },
     {
@@ -39,7 +39,7 @@
       "pct": 1.96,
       "high": 2346.22,
       "low": 2268.19,
-      "observed": "20261208113345",
+      "observed": "20261208120545",
       "source": "腾讯行情"
     },
     {
@@ -52,7 +52,7 @@
       "pct": 3.07,
       "high": 1369.17,
       "low": 1299.5,
-      "observed": "20261208113300",
+      "observed": "20261208120500",
       "source": "腾讯行情"
     },
     {
@@ -65,7 +65,7 @@
       "pct": 3.84,
       "high": 826.52,
       "low": 795.17,
-      "observed": "20261208113322",
+      "observed": "20261208120549",
       "source": "腾讯行情"
     },
     {
@@ -78,7 +78,7 @@
       "pct": 0.54,
       "high": 4015.48,
       "low": 3969.47,
-      "observed": "20261208113300",
+      "observed": "20261208120500",
       "source": "腾讯行情"
     },
     {
@@ -91,20 +91,20 @@
       "pct": 2.63,
       "high": 6521.88,
       "low": 6307.75,
-      "observed": "20261208113300",
+      "observed": "20261208120500",
       "source": "腾讯行情"
     },
     {
       "code": "hkHSI",
       "name": "恒生指数",
       "url": "https://quote.eastmoney.com/gb/hkHSI.html",
-      "price": 22530.7,
+      "price": 22584.45,
       "prev": 22351.86,
-      "chg": 178.84,
-      "pct": 0.8,
-      "high": 22558.95,
+      "chg": 232.59,
+      "pct": 1.04,
+      "high": 22593.54,
       "low": 22315.63,
-      "observed": "2026/12/08 11:18:44",
+      "observed": "2026/12/08 11:59:59",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3787.25,
+      "price": 3771.64,
       "prev": 3780.9,
-      "chg": 6.35,
-      "pct": 0.17,
+      "chg": -9.26,
+      "pct": -0.24,
       "high": 3795.27,
       "low": 3761.48,
-      "observed": "11:32:00",
+      "observed": "12:48:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 81.28,
+      "price": 81.2,
       "prev": 81.59,
-      "chg": -0.31,
-      "pct": -0.38,
+      "chg": -0.39,
+      "pct": -0.47,
       "high": 81.34,
       "low": 80.8,
-      "observed": "11:33:00",
+      "observed": "12:49:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 46.11,
+      "price": 45.89,
       "prev": 45.06,
-      "chg": 1.05,
-      "pct": 2.33,
+      "chg": 0.83,
+      "pct": 1.84,
       "high": 46.23,
       "low": 45.21,
-      "observed": "11:33:00",
+      "observed": "12:48:43",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-08T11:31+08:00",
+    "generated_at": "2026-12-08T12:49+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -449,6 +449,15 @@
       }
     ],
     "events": [
+      {
+        "title": "关于公司及子公司涉及诉讼的进展公告",
+        "source": "巨潮资讯",
+        "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300723&orgId=9900033062&announcementId=1225713123&announcementTime=2026-12-08",
+        "channel": "公司与治理",
+        "pathway": "现金流、股本或治理变化 → 估值与风险溢价",
+        "check": "核对正式公告与财务影响；风险警示、诉讼和减持先列入风险清单。",
+        "evidence": "标题触发的研究假设，尚未完成全文核验"
+      },
       {
         "title": "关于通过司法途径处理控股股东重整业绩承诺事项的进展公告",
         "source": "巨潮资讯",
