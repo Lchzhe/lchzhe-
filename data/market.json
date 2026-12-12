@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:26+08:00",
+  "updated_at": "2026-12-12T10:40+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -104,7 +104,7 @@
       "pct": -0.88,
       "high": 22278.24,
       "low": 21892.99,
-      "observed": "2026/12/11 17:11:35",
+      "observed": "2026/12/11 18:31:35",
       "source": "腾讯行情"
     }
   ],
@@ -113,39 +113,39 @@
       "code": "usDJI",
       "name": "道琼斯",
       "url": "https://quote.eastmoney.com/gb/.DJI.html",
-      "price": 49148.59,
-      "prev": 50735.17,
-      "chg": -1586.58,
-      "pct": -3.13,
-      "high": 50480.35,
-      "low": 49106.27,
-      "observed": "2026-12-10 16:31:14",
+      "price": 48993.88,
+      "prev": 49148.59,
+      "chg": -154.71,
+      "pct": -0.31,
+      "high": 49501.76,
+      "low": 48968.95,
+      "observed": "2026-12-11 16:40:01",
       "source": "腾讯行情"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "url": "https://quote.eastmoney.com/gb/.IXIC.html",
-      "price": 23334.34,
-      "prev": 24063.38,
-      "chg": -729.04,
-      "pct": -3.03,
-      "high": 24194.92,
-      "low": 23303.29,
-      "observed": "2026-12-10 17:15:59",
+      "price": 23587.96,
+      "prev": 23334.34,
+      "chg": 253.62,
+      "pct": 1.09,
+      "high": 23717.38,
+      "low": 23278.07,
+      "observed": "2026-12-11 17:15:59",
       "source": "腾讯行情"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "url": "https://quote.eastmoney.com/gb/.INX.html",
-      "price": 7046.57,
-      "prev": 7258.07,
-      "chg": -211.5,
-      "pct": -2.91,
-      "high": 7266.13,
-      "low": 7038.67,
-      "observed": "2026-12-10 16:26:47",
+      "price": 7066.17,
+      "prev": 7046.57,
+      "chg": 19.6,
+      "pct": 0.28,
+      "high": 7124.74,
+      "low": 7029.13,
+      "observed": "2026-12-11 16:39:52",
       "source": "腾讯行情"
     }
   ],
@@ -154,67 +154,62 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3728.58,
+      "price": 3729.7,
       "prev": 3682.7,
-      "chg": 45.88,
-      "pct": 1.25,
-      "high": 3733.15,
+      "chg": 47.0,
+      "pct": 1.28,
+      "high": 3740.04,
       "low": 3641.46,
-      "observed": "17:26:00",
+      "observed": "05:55:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 77.87,
+      "price": 76.82,
       "prev": 81.91,
-      "chg": -4.04,
-      "pct": -4.93,
+      "chg": -5.09,
+      "pct": -6.21,
       "high": 81.39,
-      "low": 77.55,
-      "observed": "17:26:06",
+      "low": 75.68,
+      "observed": "05:59:58",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 43.88,
+      "price": 43.94,
       "prev": 44.32,
-      "chg": -0.44,
-      "pct": -0.99,
-      "high": 44.03,
+      "chg": -0.38,
+      "pct": -0.86,
+      "high": 44.55,
       "low": 42.51,
-      "observed": "17:26:06",
+      "observed": "05:59:59",
       "source": "腾讯行情"
     }
   ],
   "breadth": {
-    "available": true,
-    "up": 2872,
-    "down": 2252,
-    "flat": 173,
-    "total": 5297,
-    "ratio": 54.2,
-    "label": "沪深主要成分估算",
-    "url": "https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&fields=f104,f105,f106&secids=1.000001,0.399001"
+    "available": false,
+    "label": "等待市场宽度接口",
+    "url": "https://quote.eastmoney.com/center/gridlist.html#hs_a_board"
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-11T17:26+08:00",
+    "generated_at": "2026-12-12T10:40+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
       "score": null,
       "confidence": null,
       "confidence_label": "未校准概率",
-      "quality_label": "较完整",
-      "covered": 4,
+      "quality_label": "部分可用",
+      "covered": 3,
       "total": 4
     },
     "session": {
-      "is_trading_day": true,
+      "is_trading_day": false,
       "next_session": "2026-12-14",
       "quote_date": "2026-12-11",
       "calendar_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
@@ -230,10 +225,10 @@
       },
       {
         "name": "市场宽度",
-        "status": "available",
-        "value": "上涨占比 54.2%",
+        "status": "missing",
+        "value": "待补充",
         "interpretation": "以接口覆盖范围为准；55%/45%为研究规则阈值，尚未完成收益检验。",
-        "caveat": "沪深主要成分估算"
+        "caveat": "等待市场宽度接口"
       },
       {
         "name": "中期趋势",
@@ -519,11 +514,11 @@
       }
     ],
     "data_quality": {
-      "label": "较完整",
+      "label": "部分可用",
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 5
+      "news_verified_today": 6
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
@@ -533,11 +528,11 @@
   },
   "analysis": {
     "stance": "信号分化，保持观察",
-    "tone": "数据覆盖：较完整；60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
+    "tone": "数据覆盖：部分可用；60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
     "watch": [
       "描述最近行情；指数相互重叠，均值不代表可投资组合。",
-      "以接口覆盖范围为准；55%/45%为研究规则阈值，尚未完成收益检验。",
-      "根据已完成交易日收盘计算，与宽度共同作描述性状态识别。"
+      "根据已完成交易日收盘计算，与宽度共同作描述性状态识别。",
+      "收盘历史剔除未收盘当日；重复抓取和休市日不新增观测。"
     ],
     "risks": [
       "价格指数日收益用于β、波动、ES和回撤；未含股息、成本或个人持仓。",
