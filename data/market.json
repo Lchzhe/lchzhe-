@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:15+08:00",
+  "updated_at": "2026-12-13T14:55+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -65,7 +65,7 @@
       "pct": -1.58,
       "high": 814.01,
       "low": 797.74,
-      "observed": "20261211153208",
+      "observed": "20261211153232",
       "source": "腾讯行情"
     },
     {
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-13T14:15+08:00",
+    "generated_at": "2026-12-13T14:55+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
