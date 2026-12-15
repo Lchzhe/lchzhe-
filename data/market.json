@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:33+08:00",
+  "updated_at": "2026-12-15T16:59+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -13,7 +13,7 @@
       "pct": -0.14,
       "high": 3642.43,
       "low": 3615.52,
-      "observed": "20261215153327",
+      "observed": "20261215161427",
       "source": "腾讯行情"
     },
     {
@@ -26,7 +26,7 @@
       "pct": 0.21,
       "high": 10816.48,
       "low": 10637.37,
-      "observed": "20261215153312",
+      "observed": "20261215161412",
       "source": "腾讯行情"
     },
     {
@@ -39,7 +39,7 @@
       "pct": 0.28,
       "high": 2339.42,
       "low": 2289.03,
-      "observed": "20261215153327",
+      "observed": "20261215161427",
       "source": "腾讯行情"
     },
     {
@@ -52,7 +52,7 @@
       "pct": 0.8,
       "high": 1355.27,
       "low": 1316.9,
-      "observed": "20261215153309",
+      "observed": "20261215161409",
       "source": "腾讯行情"
     },
     {
@@ -78,7 +78,7 @@
       "pct": -0.17,
       "high": 4002.57,
       "low": 3976.16,
-      "observed": "20261215153309",
+      "observed": "20261215161409",
       "source": "腾讯行情"
     },
     {
@@ -91,20 +91,20 @@
       "pct": 0.53,
       "high": 6600.91,
       "low": 6473.65,
-      "observed": "20261215153309",
+      "observed": "20261215161409",
       "source": "腾讯行情"
     },
     {
       "code": "hkHSI",
       "name": "恒生指数",
       "url": "https://quote.eastmoney.com/gb/hkHSI.html",
-      "price": 22153.42,
+      "price": 22126.36,
       "prev": 22332.37,
-      "chg": -178.95,
-      "pct": -0.8,
+      "chg": -206.01,
+      "pct": -0.92,
       "high": 22167.57,
       "low": 22010.56,
-      "observed": "2026/12/15 15:18:42",
+      "observed": "2026/12/15 16:43:47",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3705.67,
+      "price": 3700.13,
       "prev": 3665.67,
-      "chg": 40.0,
-      "pct": 1.09,
-      "high": 3708.78,
+      "chg": 34.46,
+      "pct": 0.94,
+      "high": 3711.66,
       "low": 3652.81,
-      "observed": "15:33:00",
+      "observed": "16:58:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 77.82,
+      "price": 77.39,
       "prev": 77.52,
-      "chg": 0.3,
-      "pct": 0.39,
+      "chg": -0.13,
+      "pct": -0.17,
       "high": 78.05,
       "low": 76.91,
-      "observed": "15:33:07",
+      "observed": "16:59:02",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 42.99,
+      "price": 42.85,
       "prev": 42.12,
-      "chg": 0.87,
-      "pct": 2.07,
-      "high": 43.05,
+      "chg": 0.73,
+      "pct": 1.75,
+      "high": 43.09,
       "low": 41.9,
-      "observed": "15:33:06",
+      "observed": "16:59:03",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-15T15:33+08:00",
+    "generated_at": "2026-12-15T16:59+08:00",
     "regime": {
       "code": "weakening",
       "label": "趋势与宽度同向走弱",
@@ -523,7 +523,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 9
+      "news_verified_today": 5
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
