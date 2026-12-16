@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T11:06+08:00",
+  "updated_at": "2026-12-16T13:17+08:00",
   "timezone": "Asia/Shanghai",
   "refresh_interval_seconds": 60,
   "sources": [
@@ -56,8 +56,8 @@
       "name": "海关总署",
       "category": "外贸",
       "url": "http://www.customs.gov.cn/",
-      "status": "restricted",
-      "detail": "HTTPError"
+      "status": "reachable",
+      "detail": "200"
     },
     {
       "id": "safe",
@@ -72,8 +72,8 @@
       "name": "中国证监会",
       "category": "监管",
       "url": "https://www.csrc.gov.cn/",
-      "status": "reachable",
-      "detail": "200"
+      "status": "restricted",
+      "detail": "URLError"
     },
     {
       "id": "cninfo",
@@ -234,7 +234,7 @@
       "url": "https://www.pbc.gov.cn/en/3688006/index.html",
       "source": "中国人民银行",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -279,7 +279,7 @@
       "url": "https://data.stats.gov.cn/",
       "source": "国家统计局数据",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
@@ -289,7 +289,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -298,7 +298,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -316,7 +316,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -325,7 +325,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -334,7 +334,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -343,7 +343,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -352,7 +352,7 @@
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -361,7 +361,7 @@
       "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -370,7 +370,7 @@
       "url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -424,20 +424,55 @@
       "url": "https://www.mof.gov.cn/",
       "source": "财政部",
       "category": "财政",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
     },
     {
-      "title": "打开海关总署官网",
-      "url": "http://www.customs.gov.cn/",
+      "title": "习近平继续出席二十国集团领导人第二十一次峰会",
+      "url": "http://www.customs.gov.cn/customs/2026-12/16/article_2026121609332579650.html",
       "source": "海关总署",
       "category": "外贸",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "source_entry",
-      "item_type": "source_entry",
-      "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
+      "published_at": "2026-12-16",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "孙梅君 署长、党委书记",
+      "url": "http://www.customs.gov.cn/customs/302249/hgzssldzj/6327982/6327983/index.html",
+      "source": "海关总署",
+      "category": "外贸",
+      "published_at": "2026-12-16T13:17+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "王 林 中央纪委国家监委驻海关总署纪检监察组组长、海关总署党委委员",
+      "url": "http://www.customs.gov.cn/customs/302249/hgzssldzj/4033175/4033177/index.html",
+      "source": "海关总署",
+      "category": "外贸",
+      "published_at": "2026-12-16T13:17+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "吴海平 副署长、党委委员",
+      "url": "http://www.customs.gov.cn/customs/302249/hgzssldzj/5597864/5597865/index.html",
+      "source": "海关总署",
+      "category": "外贸",
+      "published_at": "2026-12-16T13:17+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "王 军 副署长、党委委员",
+      "url": "http://www.customs.gov.cn/customs/302249/hgzssldzj/6546034/6546035/index.html",
+      "source": "海关总署",
+      "category": "外贸",
+      "published_at": "2026-12-16T13:17+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
       "title": "国家外汇管理局举行新任职干部宪法宣誓仪式",
@@ -485,48 +520,40 @@
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
-      "title": "吴清主席会见印度驻华大使魏嘉盟",
-      "url": "https://www.csrc.gov.cn/csrc/c106311/c7672435/content.shtml",
+      "title": "打开中国证监会官网",
+      "url": "https://www.csrc.gov.cn/",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "unknown",
+      "published_at": "2026-12-16T13:19+08:00",
+      "date_quality": "source_entry",
+      "item_type": "source_entry",
+      "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
+    },
+    {
+      "title": "晋控电力关于非公开发行可续期公司债券获得深圳证券交易所无异议函的公告",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000767&orgId=gssz0000767&announcementId=1225729174&announcementTime=2026-12-16",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-16",
+      "date_quality": "url_date",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
-      "title": "中央财办有关负责同志详解2026年中央经济工作会议精神",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7677394/content.shtml",
-      "source": "中国证监会",
-      "category": "监管",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "unknown",
+      "title": "投资者活动关系记录表",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002860&orgId=9900023097&announcementId=1225729173&announcementTime=2026-12-16",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-16",
+      "date_quality": "url_date",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
-      "title": "中国证监会党委传达学习贯彻中央经济工作会议精神",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml",
-      "source": "中国证监会",
-      "category": "监管",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "unknown",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "中国证监会严肃查处晶华微财务造假案件",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7676746/content.shtml",
-      "source": "中国证监会",
-      "category": "监管",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "unknown",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "中国证监会有关部门负责人就公司治理专项行动进展情况答记者问",
-      "url": "https://www.csrc.gov.cn/csrc/c100028/c7675583/content.shtml",
-      "source": "中国证监会",
-      "category": "监管",
-      "published_at": "2026-12-16T11:06+08:00",
-      "date_quality": "unknown",
+      "title": "投资者关系活动记录表",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=301668&orgId=9900059160&announcementId=1225729172&announcementTime=2026-12-16",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-16",
+      "date_quality": "url_date",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
@@ -541,33 +568,6 @@
     {
       "title": "投资者关系活动记录表",
       "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=300705&orgId=gfbj0832933&announcementId=1225729158&announcementTime=2026-12-16",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-16",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金报告书（草案）摘要（修订稿）",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002859&orgId=9900030782&announcementId=1225729150&announcementTime=2026-12-16",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-16",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "华联控股关于Arizaro项目收到卖方函告的提示性公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=000036&orgId=gssz0000036&announcementId=1225729155&announcementTime=2026-12-16",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-16",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "第六届董事会第六次会议决议公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002346&orgId=9900010348&announcementId=1225729141&announcementTime=2026-12-16",
       "source": "巨潮资讯",
       "category": "A股披露",
       "published_at": "2026-12-16",
@@ -624,7 +624,7 @@
       "url": "https://www.szse.cn/",
       "source": "深圳证券交易所",
       "category": "A股披露",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -724,7 +724,7 @@
       "url": "https://www.shibor.org/",
       "source": "Shibor",
       "category": "债券利率",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -734,7 +734,7 @@
       "url": "https://fred.stlouisfed.org/",
       "source": "FRED",
       "category": "全球宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -852,7 +852,7 @@
       "url": "https://www.bls.gov/",
       "source": "美国劳工统计局",
       "category": "全球宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -862,7 +862,7 @@
       "url": "https://www.bea.gov/",
       "source": "美国经济分析局",
       "category": "全球宏观",
-      "published_at": "2026-12-16T11:06+08:00",
+      "published_at": "2026-12-16T13:17+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
