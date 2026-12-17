@@ -5,13 +5,8 @@
       "name": "深证成指",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz399001,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 9917.06,
-          "volume": 582049703.0
-        },
         {
           "date": "2025-04-28",
           "close": 9855.2,
@@ -2006,6 +2001,11 @@
           "date": "2026-12-16",
           "close": 10806.19,
           "volume": 489886281.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 10813.23,
+          "volume": 483184339.0
         }
       ]
     },
@@ -2014,13 +2014,8 @@
       "name": "创业板指",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sz399006,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 1947.19,
-          "volume": 169975509.0
-        },
         {
           "date": "2025-04-28",
           "close": 1934.46,
@@ -4015,6 +4010,11 @@
           "date": "2026-12-16",
           "close": 2359.21,
           "volume": 137951440.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 2366.47,
+          "volume": 138957204.0
         }
       ]
     },
@@ -4023,13 +4023,8 @@
       "name": "上证指数",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000001,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 3295.06,
-          "volume": 411043192.0
-        },
         {
           "date": "2025-04-28",
           "close": 3288.41,
@@ -6024,6 +6019,11 @@
           "date": "2026-12-16",
           "close": 3622.14,
           "volume": 413067795.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3616.04,
+          "volume": 390367016.0
         }
       ]
     },
@@ -6032,13 +6032,8 @@
       "name": "科创50",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000688,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 1004.57,
-          "volume": 3886927.0
-        },
         {
           "date": "2025-04-28",
           "close": 1002.83,
@@ -8033,6 +8028,11 @@
           "date": "2026-12-16",
           "close": 1343.79,
           "volume": 11202453.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 1340.12,
+          "volume": 9805536.0
         }
       ]
     },
@@ -8041,12 +8041,12 @@
       "name": "北证50",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=bj899050,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
         {
-          "date": "2026-12-16",
-          "close": 827.72,
-          "volume": 4854183.0
+          "date": "2026-12-17",
+          "close": 829.26,
+          "volume": 4940995.0
         }
       ]
     },
@@ -8055,13 +8055,8 @@
       "name": "沪深300",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000300,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 3786.99,
-          "volume": 124591133.0
-        },
         {
           "date": "2025-04-28",
           "close": 3781.62,
@@ -10056,6 +10051,11 @@
           "date": "2026-12-16",
           "close": 3995.2,
           "volume": 138013265.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 3992.54,
+          "volume": 141736854.0
         }
       ]
     },
@@ -10064,13 +10064,8 @@
       "name": "中证500",
       "source": "腾讯历史日线",
       "url": "https://web.ifzq.gtimg.cn/appstock/app/fqkline/get?param=sh000905,day,,,400,qfq",
-      "fetched_at": "2026-12-17T04:27+08:00",
+      "fetched_at": "2026-12-17T16:37+08:00",
       "rows": [
-        {
-          "date": "2025-04-25",
-          "close": 5627.18,
-          "volume": 140000800.0
-        },
         {
           "date": "2025-04-28",
           "close": 5598.3,
@@ -12065,10 +12060,15 @@
           "date": "2026-12-16",
           "close": 6562.12,
           "volume": 129452075.0
+        },
+        {
+          "date": "2026-12-17",
+          "close": 6536.21,
+          "volume": 110588808.0
         }
       ]
     }
   },
   "format_version": 2,
-  "updated_at": "2026-12-17T10:21+08:00"
+  "updated_at": "2026-12-17T16:37+08:00"
 }
