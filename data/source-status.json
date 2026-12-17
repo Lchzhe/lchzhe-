@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:22+08:00",
+  "updated_at": "2026-12-18T03:48+08:00",
   "timezone": "Asia/Shanghai",
   "sources": [
     {
@@ -216,7 +216,7 @@
       "category": "全球宏观",
       "url": "https://www.bis.org/press/index.htm",
       "status": "restricted",
-      "detail": "URLError"
+      "detail": "HTTPError"
     },
     {
       "id": "tradingeconomics",
