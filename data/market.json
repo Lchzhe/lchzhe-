@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:51+08:00",
+  "updated_at": "2026-12-24T23:08+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -13,7 +13,7 @@
       "pct": 0.14,
       "high": 3586.27,
       "low": 3568.09,
-      "observed": "20261224155027",
+      "observed": "20261224161427",
       "source": "腾讯行情"
     },
     {
@@ -26,7 +26,7 @@
       "pct": 0.39,
       "high": 10556.88,
       "low": 10439.16,
-      "observed": "20261224155103",
+      "observed": "20261224161403",
       "source": "腾讯行情"
     },
     {
@@ -39,7 +39,7 @@
       "pct": 0.48,
       "high": 2259.64,
       "low": 2224.06,
-      "observed": "20261224155118",
+      "observed": "20261224161418",
       "source": "腾讯行情"
     },
     {
@@ -52,7 +52,7 @@
       "pct": 1.35,
       "high": 1266.48,
       "low": 1233.85,
-      "observed": "20261224155109",
+      "observed": "20261224161409",
       "source": "腾讯行情"
     },
     {
@@ -65,7 +65,7 @@
       "pct": 1.83,
       "high": 801.88,
       "low": 782.54,
-      "observed": "20261224153231",
+      "observed": "20261224153234",
       "source": "腾讯行情"
     },
     {
@@ -78,7 +78,7 @@
       "pct": 0.0,
       "high": 3936.96,
       "low": 3915.14,
-      "observed": "20261224155109",
+      "observed": "20261224161409",
       "source": "腾讯行情"
     },
     {
@@ -91,7 +91,7 @@
       "pct": 0.55,
       "high": 6453.49,
       "low": 6374.5,
-      "observed": "20261224155109",
+      "observed": "20261224161409",
       "source": "腾讯行情"
     },
     {
@@ -104,7 +104,7 @@
       "pct": 0.46,
       "high": 22697.41,
       "low": 22512.29,
-      "observed": "2026/12/24 15:35:49",
+      "observed": "2026/12/24 18:30:49",
       "source": "腾讯行情"
     }
   ],
@@ -113,39 +113,39 @@
       "code": "usDJI",
       "name": "道琼斯",
       "url": "https://quote.eastmoney.com/gb/.DJI.html",
-      "price": 50106.46,
-      "prev": 49781.23,
-      "chg": 325.23,
+      "price": 50433.68,
+      "prev": 50106.46,
+      "chg": 327.22,
       "pct": 0.65,
-      "high": 50118.84,
-      "low": 49794.08,
-      "observed": "2026-12-23 16:35:03",
+      "high": 50458.42,
+      "low": 50223.47,
+      "observed": "2026-12-24 10:09:00",
       "source": "腾讯行情"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "url": "https://quote.eastmoney.com/gb/.IXIC.html",
-      "price": 25028.96,
-      "prev": 24745.98,
-      "chg": 282.98,
-      "pct": 1.14,
-      "high": 25039.29,
-      "low": 24659.3,
-      "observed": "2026-12-23 17:15:59",
+      "price": 25224.48,
+      "prev": 25028.96,
+      "chg": 195.52,
+      "pct": 0.78,
+      "high": 25231.84,
+      "low": 25108.72,
+      "observed": "2026-12-24 10:09:00",
       "source": "腾讯行情"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "url": "https://quote.eastmoney.com/gb/.INX.html",
-      "price": 7378.44,
-      "prev": 7318.07,
-      "chg": 60.37,
-      "pct": 0.82,
-      "high": 7380.31,
-      "low": 7301.82,
-      "observed": "2026-12-23 16:31:24",
+      "price": 7426.1,
+      "prev": 7378.44,
+      "chg": 47.66,
+      "pct": 0.65,
+      "high": 7428.22,
+      "low": 7393.87,
+      "observed": "2026-12-24 10:09:00",
       "source": "腾讯行情"
     }
   ],
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3655.83,
+      "price": 3647.61,
       "prev": 3624.21,
-      "chg": 31.62,
-      "pct": 0.87,
-      "high": 3661.66,
+      "chg": 23.4,
+      "pct": 0.65,
+      "high": 3662.64,
       "low": 3606.47,
-      "observed": "15:50:00",
+      "observed": "23:09:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 80.78,
+      "price": 80.69,
       "prev": 81.29,
-      "chg": -0.51,
-      "pct": -0.63,
+      "chg": -0.6,
+      "pct": -0.73,
       "high": 81.43,
-      "low": 80.52,
-      "observed": "15:51:03",
+      "low": 80.24,
+      "observed": "23:09:02",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 42.69,
+      "price": 43.02,
       "prev": 41.81,
-      "chg": 0.88,
-      "pct": 2.11,
-      "high": 42.92,
+      "chg": 1.21,
+      "pct": 2.9,
+      "high": 43.06,
       "low": 41.85,
-      "observed": "15:51:03",
+      "observed": "23:09:01",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-24T15:51+08:00",
+    "generated_at": "2026-12-24T23:08+08:00",
     "regime": {
       "code": "mixed",
       "label": "信号分化，保持观察",
@@ -448,17 +448,7 @@
         "priority": "downside"
       }
     ],
-    "events": [
-      {
-        "title": "中国人民银行副行长宣昌能出席金砖国家财政和央行副手视频会",
-        "source": "中国人民银行",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122414191695096/index.html",
-        "channel": "财政与需求",
-        "pathway": "财政支出 / 需求 → 收入、利润率和资金周转",
-        "check": "核对预算规模、落地时间及收入确认；政策方向与盈利兑现分开判断。",
-        "evidence": "标题触发的研究假设，尚未完成全文核验"
-      }
-    ],
+    "events": [],
     "model_catalog": [
       {
         "name": "DCF与资本成本",
@@ -533,7 +523,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 10
+      "news_verified_today": 8
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
