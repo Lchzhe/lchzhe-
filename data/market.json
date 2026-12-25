@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:29+08:00",
+  "updated_at": "2026-12-26T01:58+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-25T22:29+08:00",
+    "generated_at": "2026-12-26T01:58+08:00",
     "regime": {
       "code": "weakening",
       "label": "趋势与宽度同向走弱",
@@ -214,7 +214,7 @@
       "total": 4
     },
     "session": {
-      "is_trading_day": true,
+      "is_trading_day": false,
       "next_session": "2026-12-28",
       "quote_date": "2026-12-25",
       "calendar_url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml",
@@ -450,12 +450,12 @@
     ],
     "events": [
       {
-        "title": "中国人民银行货币政策委员会召开2026年第四季度例会",
-        "source": "中国人民银行",
-        "url": "https://www.pbc.gov.cn/goutongjiaoliu/113456/113469/2026122518032163180/index.html",
-        "channel": "货币与信用",
-        "pathway": "融资成本 / 信用供给 → 企业现金流与折现率",
-        "check": "核对额度、适用对象、期限和银行实际执行；支持力度未量化前不判定板块必然上涨。",
+        "title": "关于公司股票可能被叠加实施其他风险警示的提示性公告",
+        "source": "巨潮资讯",
+        "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600363&orgId=gssh0600363&announcementId=1225747855&announcementTime=2026-12-26",
+        "channel": "公司与治理",
+        "pathway": "现金流、股本或治理变化 → 估值与风险溢价",
+        "check": "核对正式公告与财务影响；风险警示、诉讼和减持先列入风险清单。",
         "evidence": "标题触发的研究假设，尚未完成全文核验"
       }
     ],
@@ -533,7 +533,7 @@
       "stale": false,
       "fundamentals": false,
       "factor_returns": false,
-      "news_verified_today": 6
+      "news_verified_today": 4
     },
     "methodology": [
       "60日趋势与宽度是透明研究规则，阈值未回测，不代表预测胜率。",
