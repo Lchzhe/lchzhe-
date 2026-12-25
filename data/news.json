@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:07+08:00",
+  "updated_at": "2026-12-26T07:48+08:00",
   "timezone": "Asia/Shanghai",
   "refresh_interval_seconds": 60,
   "sources": [
@@ -72,8 +72,8 @@
       "name": "中国证监会",
       "category": "监管",
       "url": "https://www.csrc.gov.cn/",
-      "status": "restricted",
-      "detail": "URLError"
+      "status": "reachable",
+      "detail": "200"
     },
     {
       "id": "cninfo",
@@ -112,8 +112,8 @@
       "name": "中国债券信息网",
       "category": "债券利率",
       "url": "https://www.chinabond.com.cn/",
-      "status": "restricted",
-      "detail": "URLError"
+      "status": "reachable",
+      "detail": "200"
     },
     {
       "id": "shibor",
@@ -234,7 +234,7 @@
       "url": "https://www.pbc.gov.cn/en/3688006/index.html",
       "source": "中国人民银行",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -279,7 +279,7 @@
       "url": "https://data.stats.gov.cn/",
       "source": "国家统计局数据",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
@@ -289,7 +289,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -298,7 +298,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -316,7 +316,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -325,7 +325,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -334,7 +334,7 @@
       "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -343,7 +343,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -352,7 +352,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -361,7 +361,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -370,7 +370,7 @@
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -424,7 +424,7 @@
       "url": "https://www.mof.gov.cn/",
       "source": "财政部",
       "category": "财政",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
@@ -434,7 +434,7 @@
       "url": "http://www.customs.gov.cn/",
       "source": "海关总署",
       "category": "外贸",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -485,59 +485,59 @@
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
-      "title": "打开中国证监会官网",
-      "url": "https://www.csrc.gov.cn/",
+      "title": "吴清主席会见印度驻华大使魏嘉盟",
+      "url": "https://www.csrc.gov.cn/csrc/c106311/c7672435/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-26T05:09+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
+      "source": "中国证监会",
+      "category": "监管",
+      "published_at": "2026-12-26T07:48+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中国证监会就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》公开征求意见",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml",
+      "source": "中国证监会",
+      "category": "监管",
+      "published_at": "2026-12-26T07:48+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml",
+      "source": "中国证监会",
+      "category": "监管",
+      "published_at": "2026-12-26T07:48+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中国证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+      "url": "https://www.csrc.gov.cn/csrc/c100028/c7678684/content.shtml",
+      "source": "中国证监会",
+      "category": "监管",
+      "published_at": "2026-12-26T07:48+08:00",
+      "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "查看巨潮资讯最新发布",
+      "url": "https://www.cninfo.com.cn/",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
-      "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
-    },
-    {
-      "title": "关于公司股票可能被叠加实施其他风险警示的提示性公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600363&orgId=gssh0600363&announcementId=1225747855&announcementTime=2026-12-26",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-26",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "关于召开2027年第一次临时股东会的通知",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688801&orgId=9920000029&announcementId=1225747808&announcementTime=2026-12-26",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2000-00-29",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "安徽合力股份有限公司关于控股股东增持股份结果的公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600761&orgId=gssh0600761&announcementId=1225747063&announcementTime=2026-12-26",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-26",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "上海银行2026年第一次临时股东会决议公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601229&orgId=9900010207&announcementId=1225747801&announcementTime=2026-12-26",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-26",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "2026年第四次临时股东会决议公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603717&orgId=9900030817&announcementId=1225747800&announcementTime=2026-12-26",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-26",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
+      "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
     },
     {
       "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
@@ -589,7 +589,7 @@
       "url": "https://www.szse.cn/",
       "source": "深圳证券交易所",
       "category": "A股披露",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -640,21 +640,56 @@
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
-      "title": "打开中国债券信息网官网",
-      "url": "https://www.chinabond.com.cn/",
+      "title": "关于2027年全国银行间债券市场节假日休市安排的通知",
+      "url": "https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261221_855655921.html",
       "source": "中国债券信息网",
       "category": "债券利率",
-      "published_at": "2026-12-26T05:07+08:00",
-      "date_quality": "source_entry",
-      "item_type": "source_entry",
-      "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
+      "published_at": "2026-12-21",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中央国债登记结算有限责任公司关于2027年储蓄国债（电子式）业务节假日安排的通知",
+      "url": "https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261221_855655972.html",
+      "source": "中国债券信息网",
+      "category": "债券利率",
+      "published_at": "2026-12-21",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "中债收益率曲线和指数日评2026年12月25日",
+      "url": "https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261225_855679423.html",
+      "source": "中国债券信息网",
+      "category": "债券利率",
+      "published_at": "2026-12-25",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "粤港澳大湾区可持续债券市场发展报告首次发布",
+      "url": "https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261217_855648264.html",
+      "source": "中国债券信息网",
+      "category": "债券利率",
+      "published_at": "2026-12-17",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "2027年1月债券托管结算业务培训班计划安排",
+      "url": "https://www.chinabond.com.cn/xxwsy/sy_zdgz_ath/202612/t20261217_855648510.html",
+      "source": "中国债券信息网",
+      "category": "债券利率",
+      "published_at": "2026-12-17",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
       "title": "打开Shibor官网",
       "url": "https://www.shibor.org/",
       "source": "Shibor",
       "category": "债券利率",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -664,7 +699,7 @@
       "url": "https://fred.stlouisfed.org/",
       "source": "FRED",
       "category": "全球宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -782,7 +817,7 @@
       "url": "https://www.bls.gov/",
       "source": "美国劳工统计局",
       "category": "全球宏观",
-      "published_at": "2026-12-26T05:07+08:00",
+      "published_at": "2026-12-26T07:48+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -919,42 +954,6 @@
       "source": "欧洲央行",
       "category": "全球宏观",
       "published_at": "Mon, 21 Dec 2026 12:00:00 +0100",
-      "date_quality": "publisher",
-      "summary": "来自公开原始来源的最新发布。"
-    },
-    {
-      "title": "Philip R. Lane: The December 2026 monetary policy decision",
-      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
-      "source": "欧洲央行",
-      "category": "全球宏观",
-      "published_at": "Mon, 21 Dec 2026 01:00:00 +0100",
-      "date_quality": "publisher",
-      "summary": "来自公开原始来源的最新发布。"
-    },
-    {
-      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-      "source": "欧洲央行",
-      "category": "全球宏观",
-      "published_at": "Fri, 18 Dec 2026 15:00:00 +0100",
-      "date_quality": "publisher",
-      "summary": "来自公开原始来源的最新发布。"
-    },
-    {
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "source": "欧洲央行",
-      "category": "全球宏观",
-      "published_at": "Fri, 18 Dec 2026 10:00:00 +0100",
-      "date_quality": "publisher",
-      "summary": "来自公开原始来源的最新发布。"
-    },
-    {
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "source": "欧洲央行",
-      "category": "全球宏观",
-      "published_at": "Thu, 17 Dec 2026 15:00:00 +0100",
       "date_quality": "publisher",
       "summary": "来自公开原始来源的最新发布。"
     }
