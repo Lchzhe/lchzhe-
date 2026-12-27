@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T17:31+08:00",
+  "updated_at": "2026-12-28T00:30+08:00",
   "timezone": "Asia/Shanghai",
   "refresh_interval_seconds": 60,
   "sources": [
@@ -234,7 +234,7 @@
       "url": "https://www.pbc.gov.cn/en/3688006/index.html",
       "source": "中国人民银行",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -279,7 +279,7 @@
       "url": "https://data.stats.gov.cn/",
       "source": "国家统计局数据",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
@@ -289,7 +289,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -298,7 +298,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -316,7 +316,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -325,7 +325,7 @@
       "url": "https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/",
       "source": "国家统计局",
       "category": "中国宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -334,7 +334,7 @@
       "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -343,7 +343,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -352,7 +352,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -361,7 +361,7 @@
       "url": "https://www.gov.cn/zhengce/content/202612/content_7088989.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -370,7 +370,7 @@
       "url": "https://www.gov.cn/zhengce/202612/content_7087837.htm",
       "source": "中国政府网政策",
       "category": "政策",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -424,7 +424,7 @@
       "url": "https://www.mof.gov.cn/",
       "source": "财政部",
       "category": "财政",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源未提供可机器读取的列表，点击进入官网查看最新内容。"
@@ -434,7 +434,7 @@
       "url": "http://www.customs.gov.cn/",
       "source": "海关总署",
       "category": "外贸",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -489,7 +489,7 @@
       "url": "https://www.csrc.gov.cn/csrc/c106311/c7672435/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -498,7 +498,7 @@
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7680206/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -507,7 +507,7 @@
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -516,7 +516,7 @@
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7679746/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
@@ -525,8 +525,35 @@
       "url": "https://www.csrc.gov.cn/csrc/c100028/c7678684/content.shtml",
       "source": "中国证监会",
       "category": "监管",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "unknown",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "华峰测控关于可转债投资者适当性要求的风险提示性公告",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688200&orgId=9900040164&announcementId=1225747920&announcementTime=2026-12-28",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-28",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "铜峰电子第十届董事会第二十一次会议决议公告",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600237&orgId=gssh0600237&announcementId=1225747868&announcementTime=2026-12-28",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-28",
+      "date_quality": "url_date",
+      "summary": "打开原文查看完整公告、数据表或政策文件。"
+    },
+    {
+      "title": "关于以集中竞价交易方式回购A股股份的回购方案暨回购报告书",
+      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601005&orgId=9900002184&announcementId=1225747914&announcementTime=2026-12-28",
+      "source": "巨潮资讯",
+      "category": "A股披露",
+      "published_at": "2026-12-28",
+      "date_quality": "url_date",
       "summary": "打开原文查看完整公告、数据表或政策文件。"
     },
     {
@@ -541,33 +568,6 @@
     {
       "title": "益方生物关于签订诺美昔替尼（D-2570）商业权益合作协议等协议的公告",
       "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=688382&orgId=9900047884&announcementId=1225747912&announcementTime=2026-12-28",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-28",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "安徽合力股份有限公司关于使用暂时闲置募集资金进行现金管理的进展公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600761&orgId=gssh0600761&announcementId=1225747911&announcementTime=2026-12-28",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-28",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "陕西旅游：第四届董事会第十七次会议决议公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603402&orgId=gfbj0870432&announcementId=1225747906&announcementTime=2026-12-28",
-      "source": "巨潮资讯",
-      "category": "A股披露",
-      "published_at": "2026-12-28",
-      "date_quality": "url_date",
-      "summary": "打开原文查看完整公告、数据表或政策文件。"
-    },
-    {
-      "title": "关于债务豁免事项暨公司庭外重组进展的公告",
-      "url": "https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603959&orgId=9900024644&announcementId=1225747908&announcementTime=2026-12-28",
       "source": "巨潮资讯",
       "category": "A股披露",
       "published_at": "2026-12-28",
@@ -624,7 +624,7 @@
       "url": "https://www.szse.cn/",
       "source": "深圳证券交易所",
       "category": "A股披露",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -724,7 +724,7 @@
       "url": "https://www.shibor.org/",
       "source": "Shibor",
       "category": "债券利率",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:31+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -734,7 +734,7 @@
       "url": "https://fred.stlouisfed.org/",
       "source": "FRED",
       "category": "全球宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
@@ -852,7 +852,7 @@
       "url": "https://www.bls.gov/",
       "source": "美国劳工统计局",
       "category": "全球宏观",
-      "published_at": "2026-12-27T17:31+08:00",
+      "published_at": "2026-12-28T00:30+08:00",
       "date_quality": "source_entry",
       "item_type": "source_entry",
       "summary": "该来源暂时无法自动读取，点击官网仍可查看最新发布。"
