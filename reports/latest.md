@@ -1,6 +1,6 @@
 # 雷传喆 · 每日金融信息研报
 
-**报告日期：2026-12-29**　**生成时间（北京时间）：2026-12-29 08:30**
+**报告日期：2026-12-30**　**生成时间（北京时间）：2026-12-30 06:03**
 
 > 本报告把公开信息、行情快照和条件化研究判断分开呈现。建议先核对原文，再结合自己的风险承受能力决策；内容不构成个性化投资建议或收益承诺。
 
@@ -8,30 +8,31 @@
 
 ### 1. 中国宏观与政策
 
-- **学习宣传贯彻党的二十届五中全会精神**（[国家统计局](https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **第十七届中国统计开放日**（[国家统计局](https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **非凡 "十四五" 奋进新征程—— "十四五" 经济社会发展成就报告**（[国家统计局](https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **第四次全国农业普查**（[国家统计局](https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **2025年全国1%人口抽样调查**（[国家统计局](https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》**（[中国政府网政策](https://www.gov.cn/zhengce/202612/content_7089847.htm)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089830.htm)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》**（[中国政府网政策](https://www.gov.cn/zhengce/202612/content_7089648.htm)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089568.htm)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
-- **国务院关于《国家重要江河（太湖）流域防洪规划》的批复**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089018.htm)，2026-12-29T08:28+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **学习宣传贯彻党的二十届五中全会精神**（[国家统计局](https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **第十七届中国统计开放日**（[国家统计局](https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **非凡 "十四五" 奋进新征程—— "十四五" 经济社会发展成就报告**（[国家统计局](https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **第四次全国农业普查**（[国家统计局](https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **2025年全国1%人口抽样调查**（[国家统计局](https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》**（[中国政府网政策](https://www.gov.cn/zhengce/202612/content_7089847.htm)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089830.htm)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》**（[中国政府网政策](https://www.gov.cn/zhengce/202612/content_7089648.htm)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089568.htm)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
+- **国务院关于《国家重要江河（太湖）流域防洪规划》的批复**（[中国政府网政策](https://www.gov.cn/zhengce/content/202612/content_7089018.htm)，2026-12-30T06:01+08:00）：公开页面标题显示该项发布，建议打开原文核对政策对象、金额、期限和执行口径。
 
 ### 2. A 股披露与监管
 
-- **打开中国证监会官网**（[中国证监会](https://www.csrc.gov.cn/)，2026-12-29T08:30+08:00）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **2026年第二次临时股东会决议公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=003036&orgId=9900023478&announcementId=1225752960&announcementTime=2026-12-29)，2026-12-29）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **关于控股股东及其一致行动人增持计划进展暨权益变动触及1%及5%整数倍的公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002501&orgId=9900015790&announcementId=1225752931&announcementTime=2026-12-29)，2026-12-29）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **湖南新五丰股份有限公司第六届董事会独立董事专门会议第八次会议决议**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600975&orgId=gssh0600975&announcementId=1225752812&announcementTime=2026-12-29)，2026-12-29）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **海天味业第六届董事会第十七次会议决议公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603288&orgId=9900023228&announcementId=1225752594&announcementTime=2026-12-29)，2026-12-29）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **江阴市恒润重工股份有限公司第五届董事会第二十次会议决议公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603985&orgId=9900023733&announcementId=1225752572&announcementTime=2026-12-29)，2026-12-29）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
-- **打开深圳证券交易所官网**（[深圳证券交易所](https://www.szse.cn/)，2026-12-29T08:28+08:00）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **打开中国证监会官网**（[中国证监会](https://www.csrc.gov.cn/)，2026-12-30T06:03+08:00）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **华夏幸福基业股份有限公司关于重整计划资本公积金转增股本事项实施的提示性公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600340&orgId=gssh0600340&announcementId=1225755764&announcementTime=2026-12-30)，2026-12-30）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601880&orgId=gshk0002880&announcementId=1225756398&announcementTime=2026-12-30)，2026-12-30）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **四创电子关于召开2027年第一次临时股东会的通知**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600990&orgId=gssh0600990&announcementId=1225756384&announcementTime=2026-12-30)，2026-12-30）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **兰石重装股票交易异常波动公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&orgId=9900023006&announcementId=1225756320&announcementTime=2026-12-30)，2026-12-30）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **重庆千里科技股份有限公司关于控股股东满江红基金延长存续期进展的公告**（[巨潮资讯](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601777&orgId=9900016000&announcementId=1225756291&announcementTime=2026-12-30)，2026-12-30）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
+- **打开深圳证券交易所官网**（[深圳证券交易所](https://www.szse.cn/)，2026-12-30T06:01+08:00）：先判断公告是否改变盈利预测、资产负债表、治理结构或交易约束，再决定是否进入研究清单。
 
 ### 3. 全球宏观与跨市场
 
-- **打开FRED官网**（[FRED](https://fred.stlouisfed.org/)，2026-12-29T08:28+08:00）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
+- **打开FRED官网**（[FRED](https://fred.stlouisfed.org/)，2026-12-30T06:01+08:00）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
+- **Agencies release annual asset-size thresholds under Community Reinvestment Act regulations**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm)，Tue, 29 Dec 2026 19:00:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 - **Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm)，Mon, 21 Dec 2026 21:00:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 - **Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm)，Thu, 17 Dec 2026 20:30:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 - **Federal Reserve Board issues enforcement action with former employee of Heritage State Bank**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm)，Thu, 17 Dec 2026 16:00:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
@@ -40,29 +41,28 @@
 - **Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm)，Thu, 10 Dec 2026 16:45:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 - **Federal Reserve issues FOMC statement**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm)，Wed, 9 Dec 2026 19:00:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 - **Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm)，Wed, 9 Dec 2026 19:00:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
-- **Federal Reserve Board announces approval of application by First Bancorp**（[美联储](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm)，Fri, 4 Dec 2026 21:30:00 GMT）：作为外部变量观察，重点核对其对利率、美元、能源和风险偏好的传导路径。
 
 ### 4. 当日市场快照
 
 | 资产 | 收盘/最新 | 涨跌幅 | 数据来源 |
 |---|---:|---:|---|
-| [上证指数](https://quote.eastmoney.com/zs000001.html) | 3,553.67 | -0.11% | 腾讯行情 |
-| [深证成指](https://quote.eastmoney.com/zs399001.html) | 10,274.88 | -0.34% | 腾讯行情 |
-| [创业板指](https://quote.eastmoney.com/zs399006.html) | 2,194.40 | +0.23% | 腾讯行情 |
-| [科创50](https://quote.eastmoney.com/zs000688.html) | 1,212.07 | -1.83% | 腾讯行情 |
-| [北证50](https://quote.eastmoney.com/bj899050.html) | 769.24 | +0.09% | 腾讯行情 |
-| [沪深300](https://quote.eastmoney.com/zs000300.html) | 3,899.96 | -0.07% | 腾讯行情 |
-| [中证500](https://quote.eastmoney.com/zs000905.html) | 6,311.96 | -0.09% | 腾讯行情 |
-| [恒生指数](https://quote.eastmoney.com/gb/hkHSI.html) | 22,383.55 | -1.38% | 腾讯行情 |
+| [上证指数](https://quote.eastmoney.com/zs000001.html) | 3,562.50 | +0.25% | 腾讯行情 |
+| [深证成指](https://quote.eastmoney.com/zs399001.html) | 10,317.81 | +0.42% | 腾讯行情 |
+| [创业板指](https://quote.eastmoney.com/zs399006.html) | 2,199.48 | +0.23% | 腾讯行情 |
+| [科创50](https://quote.eastmoney.com/zs000688.html) | 1,216.62 | +0.38% | 腾讯行情 |
+| [北证50](https://quote.eastmoney.com/bj899050.html) | 770.11 | +0.11% | 腾讯行情 |
+| [沪深300](https://quote.eastmoney.com/zs000300.html) | 3,912.01 | +0.31% | 腾讯行情 |
+| [中证500](https://quote.eastmoney.com/zs000905.html) | 6,316.01 | +0.06% | 腾讯行情 |
+| [恒生指数](https://quote.eastmoney.com/gb/hkHSI.html) | 22,496.09 | +0.50% | 腾讯行情 |
 
 **市场宽度：**
-上涨 1924 家、下跌 3185 家、平盘 183 家，上涨占比 36.4%；口径为沪深主要成分估算。
+市场宽度接口当日不可用，不能据此推断涨跌家数；请打开行情中心核对。
 
 **海外指数：**
-道琼斯 50,481.92（-0.11%）；纳斯达克 25,090.63（-0.38%）；标普500 7,418.97（-0.16%）
+道琼斯 50,455.94（-0.05%）；纳斯达克 24,936.33（-0.61%）；标普500 7,393.40（-0.34%）
 
 **大宗商品：**
-伦敦金 3,598.72（+0.12%）；纽约原油 80.07（+0.23%）；伦敦银 42.19（+0.71%）
+伦敦金 3,543.09（-1.43%）；纽约原油 78.74（-1.44%）；伦敦银 41.38（-1.23%）
 
 ## 二、现代金融理论分析框架
 
@@ -70,19 +70,19 @@
 
 ### 1. 市场状态与证据强度
 
-- 当前状态：**趋势与宽度同向走弱**；证据分数 None/100；置信度 未校准概率。
-- A股指数截面：7个指数均值 -0.30% · 分化 0.70个百分点；描述最近行情；指数相互重叠，均值不代表可投资组合。（限制：港股单列，不计入A股截面。）
-- 市场宽度：上涨占比 36.4%；以接口覆盖范围为准；55%/45%为研究规则阈值，尚未完成收益检验。（限制：沪深主要成分估算）
-- 中期趋势：沪深300距60日均线 -3.87%；根据已完成交易日收盘计算，与宽度共同作描述性状态识别。（限制：未训练HMM，也未给出上涨概率。）
-- 样本与时间：历史截至 2026-12-28 · 399个日收益；收盘历史剔除未收盘当日；重复抓取和休市日不新增观测。（限制：抓取时间与交易日期分开记录。）
+- 当前状态：**信号分化，保持观察**；证据分数 None/100；置信度 未校准概率。
+- A股指数截面：7个指数均值 +0.25% · 分化 0.13个百分点；描述最近行情；指数相互重叠，均值不代表可投资组合。（限制：港股单列，不计入A股截面。）
+- 市场宽度：待补充；以接口覆盖范围为准；55%/45%为研究规则阈值，尚未完成收益检验。（限制：等待市场宽度接口）
+- 中期趋势：沪深300距60日均线 -3.40%；根据已完成交易日收盘计算，与宽度共同作描述性状态识别。（限制：未训练HMM，也未给出上涨概率。）
+- 样本与时间：历史截至 2026-12-29 · 399个日收益；收盘历史剔除未收盘当日；重复抓取和休市日不新增观测。（限制：抓取时间与交易日期分开记录。）
 
 ### 2. 多因子透视
 
 - **市场敏感度 β**（线性市场回归）：相对于沪深300的日收益敏感度，暂不可评分。下表提供对齐交易日回归；未扣无风险利率，未输出 CAPM 预期收益或 alpha。
-- **12—1 月动量**（动量研究中的价格描述指标）：-11.31%，暂不可评分。沪深300第t-21日收盘 / 第t-252日收盘 - 1；排除最近21个交易日，不是 Carhart 横截面因子收益。
+- **12—1 月动量**（动量研究中的价格描述指标）：-9.62%，暂不可评分。沪深300第t-21日收盘 / 第t-252日收盘 - 1；排除最近21个交易日，不是 Carhart 横截面因子收益。
 - **估值与现金流**（DCF / 相对估值）：公司财务与预测数据待接入，暂不可评分。需要 FCFF/FCFE、净债务、折现率和增长情景；暂不生成目标价。
 - **盈利与投资**（Fama-French 五因子）：A股本地因子组合待接入，暂不可评分。需要时点一致的账面价值、盈利、资产增长、规模、无风险利率与因子收益；未拟合五因子回归。
-- **滚动风险**（历史波动 / ES / 回撤）：63日年化波动 +15.73%，暂不可评分。ES 使用全体250日收益的最差5%尾部，包括所有损益；一日95%研究口径，不等同银行监管ES。
+- **滚动风险**（历史波动 / ES / 回撤）：63日年化波动 +15.75%，暂不可评分。ES 使用全体250日收益的最差5%尾部，包括所有损益；一日95%研究口径，不等同银行监管ES。
 
 ### 3. 情景与行动条件
 
@@ -92,16 +92,16 @@
 
 ### 4. 风险约束
 
-- 滚动 399 个观测：年化实现波动 0.15734056855607134，95% Expected Shortfall 0.026053776398133114，最大回撤 0.22954506824569243。
+- 滚动 399 个观测：年化实现波动 0.1575391025988603，95% Expected Shortfall 0.026053776398133114，最大回撤 0.22954506824569243。
 
 ### 5. 交易日与数据质量
 
-- 交易日判断：是；行情日期：2026-12-28；下一交易日：2026-12-30。日历入口：[https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml](https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml)。
-- 数据质量：较完整；当日已核验发布日期消息 5 条；基本面因子=未接入，本地因子收益=未接入。
+- 交易日判断：是；行情日期：2026-12-29；下一交易日：2026-12-31。日历入口：[https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml](https://www.sse.com.cn/disclosure/announcement/general/c/c_20251222_10802507.shtml)。
+- 数据质量：部分可用；当日已核验发布日期消息 6 条；基本面因子=未接入，本地因子收益=未接入。
 
 ### 6. 事件传导链
 
-- 当日没有足够的可核验发行方日期事件触发传导假设；抓取时间不会被当作新闻发布日期。
+- **公司与治理**：[辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601880&orgId=gshk0002880&announcementId=1225756398&announcementTime=2026-12-30)；传导路径：现金流、股本或治理变化 → 估值与风险溢价；核验要求：核对正式公告与财务影响；风险警示、诉讼和减持先列入风险清单。。
 
 ### 7. 理论模型目录
 
@@ -115,10 +115,10 @@
 
 ### 1. 指数与市场宽度
 
-- 主要指数中 2 个上涨、6 个下跌，平均涨跌幅 —；这说明指数表现并非完全同向。
-- 市场宽度上涨占比为 36.4% 。该指标低于 50% 时，短线赚钱效应需要更多确认，单看指数上涨容易高估市场强度。
-- 相对强势：创业板指 +0.23%、北证50 +0.09%、沪深300 -0.07%。
-- 相对弱势：科创50 -1.83%、恒生指数 -1.38%、深证成指 -0.34%。
+- 主要指数中 8 个上涨、0 个下跌，平均涨跌幅 —；这说明指数表现并非完全同向。
+- 市场宽度缺少可用数据，暂不把指数变化外推为全市场机会。
+- 相对强势：恒生指数 +0.50%、深证成指 +0.42%、科创50 +0.38%。
+- 相对弱势：中证500 +0.06%、北证50 +0.11%、创业板指 +0.23%。
 
 ### 2. 跨市场传导
 
@@ -153,7 +153,7 @@
 
 ## 六、信息来源与可追溯性
 
-本次报告使用的数据快照：新闻 2026-12-29T08:28+08:00；行情 2026-12-29T08:28+08:00；行情接口：腾讯行情公开接口。
+本次报告使用的数据快照：新闻 2026-12-30T06:01+08:00；行情 2026-12-30T06:01+08:00；行情接口：腾讯行情公开接口。
 
 | 来源 | 类别 | 状态 | 原始入口 |
 |---|---|---|---|
@@ -201,29 +201,30 @@
 
 | 时间 | 类别 | 来源 | 标题 | 原文 |
 |---|---|---|---|---|
-| 2026-12-29T08:28+08:00 | 中国宏观 | 中国人民银行 | [English Version](https://www.pbc.gov.cn/en/3688006/index.html) | https://www.pbc.gov.cn/en/3688006/index.html |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局数据 | [查看国家统计局数据最新发布](https://data.stats.gov.cn/) | https://data.stats.gov.cn/ |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局 | [学习宣传贯彻党的二十届五中全会精神](https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html) | https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局 | [第十七届中国统计开放日](https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html) | https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局 | [非凡 "十四五" 奋进新征程—— "十四五" 经济社会发展成就报告](https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html) | https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局 | [第四次全国农业普查](https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/) | https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/ |
-| 2026-12-29T08:28+08:00 | 中国宏观 | 国家统计局 | [2025年全国1%人口抽样调查](https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/) | https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/ |
-| 2026-12-29T08:28+08:00 | 政策 | 中国政府网政策 | [中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》](https://www.gov.cn/zhengce/202612/content_7089847.htm) | https://www.gov.cn/zhengce/202612/content_7089847.htm |
-| 2026-12-29T08:28+08:00 | 政策 | 中国政府网政策 | [国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知](https://www.gov.cn/zhengce/content/202612/content_7089830.htm) | https://www.gov.cn/zhengce/content/202612/content_7089830.htm |
-| 2026-12-29T08:28+08:00 | 政策 | 中国政府网政策 | [中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》](https://www.gov.cn/zhengce/202612/content_7089648.htm) | https://www.gov.cn/zhengce/202612/content_7089648.htm |
-| 2026-12-29T08:28+08:00 | 政策 | 中国政府网政策 | [国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复](https://www.gov.cn/zhengce/content/202612/content_7089568.htm) | https://www.gov.cn/zhengce/content/202612/content_7089568.htm |
-| 2026-12-29T08:28+08:00 | 政策 | 中国政府网政策 | [国务院关于《国家重要江河（太湖）流域防洪规划》的批复](https://www.gov.cn/zhengce/content/202612/content_7089018.htm) | https://www.gov.cn/zhengce/content/202612/content_7089018.htm |
-| 2026-12-29T08:28+08:00 | 财政 | 财政部 | [查看财政部最新发布](https://www.mof.gov.cn/) | https://www.mof.gov.cn/ |
-| 2026-12-29T08:28+08:00 | 外贸 | 海关总署 | [打开海关总署官网](http://www.customs.gov.cn/) | http://www.customs.gov.cn/ |
-| 2026-12-29T08:30+08:00 | 监管 | 中国证监会 | [打开中国证监会官网](https://www.csrc.gov.cn/) | https://www.csrc.gov.cn/ |
-| 2026-12-29 | A股披露 | 巨潮资讯 | [2026年第二次临时股东会决议公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=003036&orgId=9900023478&announcementId=1225752960&announcementTime=2026-12-29) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=003036&orgId=9900023478&announcementId=1225752960&announcementTime=2026-12-29 |
-| 2026-12-29 | A股披露 | 巨潮资讯 | [关于控股股东及其一致行动人增持计划进展暨权益变动触及1%及5%整数倍的公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002501&orgId=9900015790&announcementId=1225752931&announcementTime=2026-12-29) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=002501&orgId=9900015790&announcementId=1225752931&announcementTime=2026-12-29 |
-| 2026-12-29 | A股披露 | 巨潮资讯 | [湖南新五丰股份有限公司第六届董事会独立董事专门会议第八次会议决议](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600975&orgId=gssh0600975&announcementId=1225752812&announcementTime=2026-12-29) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600975&orgId=gssh0600975&announcementId=1225752812&announcementTime=2026-12-29 |
-| 2026-12-29 | A股披露 | 巨潮资讯 | [海天味业第六届董事会第十七次会议决议公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603288&orgId=9900023228&announcementId=1225752594&announcementTime=2026-12-29) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603288&orgId=9900023228&announcementId=1225752594&announcementTime=2026-12-29 |
-| 2026-12-29 | A股披露 | 巨潮资讯 | [江阴市恒润重工股份有限公司第五届董事会第二十次会议决议公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603985&orgId=9900023733&announcementId=1225752572&announcementTime=2026-12-29) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603985&orgId=9900023733&announcementId=1225752572&announcementTime=2026-12-29 |
-| 2026-12-29T08:28+08:00 | A股披露 | 深圳证券交易所 | [打开深圳证券交易所官网](https://www.szse.cn/) | https://www.szse.cn/ |
-| 2026-12-29T08:28+08:00 | 债券利率 | Shibor | [打开Shibor官网](https://www.shibor.org/) | https://www.shibor.org/ |
-| 2026-12-29T08:28+08:00 | 全球宏观 | FRED | [打开FRED官网](https://fred.stlouisfed.org/) | https://fred.stlouisfed.org/ |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 中国人民银行 | [English Version](https://www.pbc.gov.cn/en/3688006/index.html) | https://www.pbc.gov.cn/en/3688006/index.html |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局数据 | [查看国家统计局数据最新发布](https://data.stats.gov.cn/) | https://data.stats.gov.cn/ |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局 | [学习宣传贯彻党的二十届五中全会精神](https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html) | https://www.stats.gov.cn/zt_18555/zthd/wzqh2026/index.html |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局 | [第十七届中国统计开放日](https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html) | https://www.stats.gov.cn/zt_18555/zthd/sjtjr/tjr17/index.html |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局 | [非凡 "十四五" 奋进新征程—— "十四五" 经济社会发展成就报告](https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html) | https://www.stats.gov.cn/zt_18555/ztfx/sswjjshfzcjbg/index.html |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局 | [第四次全国农业普查](https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/) | https://www.stats.gov.cn/zt_18555/zdtjgz/zgnypc/d4cnypc/ |
+| 2026-12-30T06:01+08:00 | 中国宏观 | 国家统计局 | [2025年全国1%人口抽样调查](https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/) | https://www.stats.gov.cn/zt_18555/zdtjgz/cydc/2025cydc/ |
+| 2026-12-30T06:01+08:00 | 政策 | 中国政府网政策 | [中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》](https://www.gov.cn/zhengce/202612/content_7089847.htm) | https://www.gov.cn/zhengce/202612/content_7089847.htm |
+| 2026-12-30T06:01+08:00 | 政策 | 中国政府网政策 | [国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知](https://www.gov.cn/zhengce/content/202612/content_7089830.htm) | https://www.gov.cn/zhengce/content/202612/content_7089830.htm |
+| 2026-12-30T06:01+08:00 | 政策 | 中国政府网政策 | [中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》](https://www.gov.cn/zhengce/202612/content_7089648.htm) | https://www.gov.cn/zhengce/202612/content_7089648.htm |
+| 2026-12-30T06:01+08:00 | 政策 | 中国政府网政策 | [国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复](https://www.gov.cn/zhengce/content/202612/content_7089568.htm) | https://www.gov.cn/zhengce/content/202612/content_7089568.htm |
+| 2026-12-30T06:01+08:00 | 政策 | 中国政府网政策 | [国务院关于《国家重要江河（太湖）流域防洪规划》的批复](https://www.gov.cn/zhengce/content/202612/content_7089018.htm) | https://www.gov.cn/zhengce/content/202612/content_7089018.htm |
+| 2026-12-30T06:01+08:00 | 财政 | 财政部 | [查看财政部最新发布](https://www.mof.gov.cn/) | https://www.mof.gov.cn/ |
+| 2026-12-30T06:01+08:00 | 外贸 | 海关总署 | [打开海关总署官网](http://www.customs.gov.cn/) | http://www.customs.gov.cn/ |
+| 2026-12-30T06:03+08:00 | 监管 | 中国证监会 | [打开中国证监会官网](https://www.csrc.gov.cn/) | https://www.csrc.gov.cn/ |
+| 2026-12-30 | A股披露 | 巨潮资讯 | [华夏幸福基业股份有限公司关于重整计划资本公积金转增股本事项实施的提示性公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600340&orgId=gssh0600340&announcementId=1225755764&announcementTime=2026-12-30) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600340&orgId=gssh0600340&announcementId=1225755764&announcementTime=2026-12-30 |
+| 2026-12-30 | A股披露 | 巨潮资讯 | [辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601880&orgId=gshk0002880&announcementId=1225756398&announcementTime=2026-12-30) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601880&orgId=gshk0002880&announcementId=1225756398&announcementTime=2026-12-30 |
+| 2026-12-30 | A股披露 | 巨潮资讯 | [四创电子关于召开2027年第一次临时股东会的通知](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600990&orgId=gssh0600990&announcementId=1225756384&announcementTime=2026-12-30) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=600990&orgId=gssh0600990&announcementId=1225756384&announcementTime=2026-12-30 |
+| 2026-12-30 | A股披露 | 巨潮资讯 | [兰石重装股票交易异常波动公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&orgId=9900023006&announcementId=1225756320&announcementTime=2026-12-30) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&orgId=9900023006&announcementId=1225756320&announcementTime=2026-12-30 |
+| 2026-12-30 | A股披露 | 巨潮资讯 | [重庆千里科技股份有限公司关于控股股东满江红基金延长存续期进展的公告](https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601777&orgId=9900016000&announcementId=1225756291&announcementTime=2026-12-30) | https://www.cninfo.com.cn/new/disclosure/detail?stockCode=601777&orgId=9900016000&announcementId=1225756291&announcementTime=2026-12-30 |
+| 2026-12-30T06:01+08:00 | A股披露 | 深圳证券交易所 | [打开深圳证券交易所官网](https://www.szse.cn/) | https://www.szse.cn/ |
+| 2026-12-30T06:01+08:00 | 债券利率 | Shibor | [打开Shibor官网](https://www.shibor.org/) | https://www.shibor.org/ |
+| 2026-12-30T06:01+08:00 | 全球宏观 | FRED | [打开FRED官网](https://fred.stlouisfed.org/) | https://fred.stlouisfed.org/ |
+| Tue, 29 Dec 2026 19:00:00 GMT | 全球宏观 | 美联储 | [Agencies release annual asset-size thresholds under Community Reinvestment Act regulations](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm |
 | Mon, 21 Dec 2026 21:00:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm |
 | Thu, 17 Dec 2026 20:30:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm |
 | Thu, 17 Dec 2026 16:00:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board issues enforcement action with former employee of Heritage State Bank](https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm |
@@ -234,9 +235,8 @@
 | Wed, 9 Dec 2026 19:00:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm) | https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm |
 | Fri, 4 Dec 2026 21:30:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board announces approval of application by First Bancorp](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm |
 | Tue, 1 Dec 2026 21:00:00 GMT | 全球宏观 | 美联储 | [Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure](https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm |
-| Wed, 25 Nov 2026 20:00:00 GMT | 全球宏观 | 美联储 | [Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm) | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm |
 | Wed, 25 Nov 2026 20:00:00 GMT | 全球宏观 | 美联储 | [Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions](https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm) | https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm |
-| 2026-12-29T08:28+08:00 | 全球宏观 | 美国劳工统计局 | [打开美国劳工统计局官网](https://www.bls.gov/) | https://www.bls.gov/ |
+| 2026-12-30T06:01+08:00 | 全球宏观 | 美国劳工统计局 | [打开美国劳工统计局官网](https://www.bls.gov/) | https://www.bls.gov/ |
 | Wed, 23 Dec 2026 08:30:00 EST | 全球宏观 | 美国经济分析局 | [Personal Income and Outlays, November 2026](https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026) | https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026 |
 | Wed, 23 Dec 2026 08:30:00 EST | 全球宏观 | 美国经济分析局 | [GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026](https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd) | https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd |
 | Fri, 18 Dec 2026 08:30:00 EST | 全球宏观 | 美国经济分析局 | [U.S. International Transactions and Investment Position, 3rd Quarter 2026](https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026) | https://www.bea.gov/news/2026/us-international-transactions-and-investment-position-3rd-quarter-2026 |
