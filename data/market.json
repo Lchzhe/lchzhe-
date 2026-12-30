@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:49+08:00",
+  "updated_at": "2026-12-31T06:52+08:00",
   "timezone": "Asia/Shanghai",
   "provider": "腾讯行情公开接口",
   "indices": [
@@ -132,7 +132,7 @@
       "pct": -0.83,
       "high": 24999.65,
       "low": 24565.92,
-      "observed": "2026-12-30 16:51:00",
+      "observed": "2026-12-30 17:15:59",
       "source": "腾讯行情"
     },
     {
@@ -154,39 +154,39 @@
       "code": "hf_XAU",
       "name": "伦敦金",
       "url": "https://quote.eastmoney.com/globalfuture/GC00.html",
-      "price": 3525.06,
+      "price": 3526.4,
       "prev": 3543.09,
-      "chg": -18.03,
-      "pct": -0.51,
+      "chg": -16.69,
+      "pct": -0.47,
       "high": 3572.87,
       "low": 3513.47,
-      "observed": "05:51:00",
+      "observed": "05:57:00",
       "source": "腾讯行情"
     },
     {
       "code": "hf_CL",
       "name": "纽约原油",
       "url": "https://quote.eastmoney.com/globalfuture/CL00.html",
-      "price": 77.28,
+      "price": 77.31,
       "prev": 78.93,
-      "chg": -1.65,
-      "pct": -2.09,
+      "chg": -1.62,
+      "pct": -2.06,
       "high": 78.85,
       "low": 76.18,
-      "observed": "05:50:50",
+      "observed": "05:59:58",
       "source": "腾讯行情"
     },
     {
       "code": "hf_SI",
       "name": "伦敦银",
       "url": "https://quote.eastmoney.com/globalfuture/SI00.html",
-      "price": 40.62,
+      "price": 40.63,
       "prev": 41.47,
-      "chg": -0.85,
-      "pct": -2.06,
+      "chg": -0.84,
+      "pct": -2.04,
       "high": 41.88,
       "low": 40.42,
-      "observed": "05:50:35",
+      "observed": "05:59:58",
       "source": "腾讯行情"
     }
   ],
@@ -202,7 +202,7 @@
   },
   "advanced_analysis": {
     "framework_version": "3.0-research",
-    "generated_at": "2026-12-31T05:49+08:00",
+    "generated_at": "2026-12-31T06:52+08:00",
     "regime": {
       "code": "weakening",
       "label": "趋势与宽度同向走弱",
